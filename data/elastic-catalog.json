@@ -1,0 +1,1398 @@
+{
+  "format": "kontexte.elastic-catalog/1",
+  "patterns": {
+    "chaine-production": {
+      "name": "Livrable transmis",
+      "rule": "Chaque rôle produit un élément vérifiable utilisé par le suivant."
+    },
+    "prototype": {
+      "name": "Concevoir, fabriquer, vérifier",
+      "rule": "Comparer des solutions, documenter le choix, réviser."
+    },
+    "deliberation": {
+      "name": "Arguments puis décision",
+      "rule": "Collecter avis; délibérer sur des critères; conserver les désaccords."
+    },
+    "enquete": {
+      "name": "Indices distribués",
+      "rule": "Observer, partager les seuls fragments autorisés, recouper, expliquer."
+    },
+    "production-collective": {
+      "name": "Contributions parallèles",
+      "rule": "Des lots indépendants convergent vers une représentation ou un objet commun."
+    },
+    "planification": {
+      "name": "Contraintes, plan, contrôle",
+      "rule": "Rassembler contraintes puis comparer les options et vérifier le plan."
+    },
+    "stations": {
+      "name": "Stations et synthèse",
+      "rule": "Réaliser une station et restituer des indices à la synthèse."
+    },
+    "pratique-individuelle": {
+      "name": "Pratique et explicitation",
+      "rule": "Réaliser puis expliquer; sans dépendance artificielle à un pair."
+    }
+  },
+  "missions": {
+    "atelier-mecanique": {
+      "source_version": "0.1.0",
+      "pattern": "prototype",
+      "activities": [
+        {
+          "step_id": "phase-1",
+          "tool": "kolor",
+          "instruction": "Faire un croquis codé par couleur; comparer deux solutions.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-mecanicien",
+          "role": "mecanicien",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Dessine deux améliorations possibles, puis justifie celle que tu retiens.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-inventeur",
+          "role": "inventeur",
+          "after": [
+            "phase-2"
+          ],
+          "instruction": "Dessine deux améliorations possibles, puis justifie celle que tu retiens.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-scientifique",
+          "role": "scientifique",
+          "after": [
+            "phase-3"
+          ],
+          "instruction": "Dessine deux améliorations possibles, puis justifie celle que tu retiens.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-kolor",
+          "role": "mecanicien",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Faire un croquis codé par couleur; comparer deux solutions.",
+          "kind": "challenge",
+          "tool": "kolor"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "boulangerie": {
+      "source_version": "0.1.0",
+      "pattern": "chaine-production",
+      "activities": [
+        {
+          "step_id": "phase-1",
+          "tool": "kolor",
+          "instruction": "Créer une étiquette fictive qui distingue les formats de pain.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-boulanger",
+          "role": "boulanger",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Prévois une commande de 18 pains; compare les quantités avec la commande initiale.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-fermier",
+          "role": "fermier",
+          "after": [
+            "phase-2"
+          ],
+          "instruction": "Prévois une commande de 18 pains; compare les quantités avec la commande initiale.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-comptable",
+          "role": "comptable",
+          "after": [
+            "phase-3"
+          ],
+          "instruction": "Prévois une commande de 18 pains; compare les quantités avec la commande initiale.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-kolor",
+          "role": "boulanger",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Créer une étiquette fictive qui distingue les formats de pain.",
+          "kind": "challenge",
+          "tool": "kolor"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "chantier-maquette": {
+      "source_version": "0.1.0",
+      "pattern": "prototype",
+      "activities": [
+        {
+          "step_id": "phase-1",
+          "tool": "kolor",
+          "instruction": "Coder les pièces de la maquette par couleur.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-architecte",
+          "role": "architecte",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Imagine une variante de la maquette avec moins de matériaux et explique ton choix.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-menuisier",
+          "role": "menuisier",
+          "after": [
+            "phase-2"
+          ],
+          "instruction": "Imagine une variante de la maquette avec moins de matériaux et explique ton choix.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-regisseur",
+          "role": "regisseur",
+          "after": [
+            "phase-3"
+          ],
+          "instruction": "Imagine une variante de la maquette avec moins de matériaux et explique ton choix.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-kolor",
+          "role": "architecte",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Coder les pièces de la maquette par couleur.",
+          "kind": "challenge",
+          "tool": "kolor"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "conseil-village": {
+      "source_version": "0.1.0",
+      "pattern": "deliberation",
+      "activities": [
+        {
+          "step_id": "phase-1",
+          "tool": "karacter",
+          "instruction": "Inventer un habitant fictif et rédiger son avis.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-politicien",
+          "role": "politicien",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Formule un argument contraire et propose un compromis équitable.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-redacteur",
+          "role": "redacteur",
+          "after": [
+            "phase-2"
+          ],
+          "instruction": "Formule un argument contraire et propose un compromis équitable.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-lecteur",
+          "role": "lecteur",
+          "after": [
+            "phase-3"
+          ],
+          "instruction": "Formule un argument contraire et propose un compromis équitable.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-karacter",
+          "role": "politicien",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Inventer un habitant fictif et rédiger son avis.",
+          "kind": "challenge",
+          "tool": "karacter"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "expedition": {
+      "source_version": "0.1.0",
+      "pattern": "enquete",
+      "activities": [
+        {
+          "step_id": "phase-1",
+          "tool": "konstellation",
+          "instruction": "Consulter une référence publique validée par l’enseignant, puis citer ce qui confirme une observation.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-explorateur",
+          "role": "explorateur",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Propose un deuxième itinéraire et explique deux critères de comparaison.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-messager",
+          "role": "messager",
+          "after": [
+            "phase-2"
+          ],
+          "instruction": "Propose un deuxième itinéraire et explique deux critères de comparaison.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-scientifique",
+          "role": "scientifique",
+          "after": [
+            "phase-3"
+          ],
+          "instruction": "Propose un deuxième itinéraire et explique deux critères de comparaison.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-konstellation",
+          "role": "explorateur",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Consulter une référence publique validée par l’enseignant, puis citer ce qui confirme une observation.",
+          "kind": "challenge",
+          "tool": "konstellation"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "fete-sorciere": {
+      "source_version": "1.0.0",
+      "pattern": "production-collective",
+      "activities": [
+        {
+          "step_id": "invitation",
+          "tool": "kolor",
+          "instruction": "Composer une palette lisible pour les invitations et justifier les contrastes.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-sorciere",
+          "role": "sorciere",
+          "after": [
+            "invitation",
+            "repartition"
+          ],
+          "instruction": "Propose une invitation alternative pour un autre nombre d’invités et explique les ajustements.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-origamiste",
+          "role": "origamiste",
+          "after": [
+            "origami"
+          ],
+          "instruction": "Propose une invitation alternative pour un autre nombre d’invités et explique les ajustements.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-traducteur",
+          "role": "traducteur",
+          "after": [
+            "bilingue"
+          ],
+          "instruction": "Propose une invitation alternative pour un autre nombre d’invités et explique les ajustements.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-messager",
+          "role": "messager",
+          "after": [
+            "echange-indices"
+          ],
+          "instruction": "Propose une invitation alternative pour un autre nombre d’invités et explique les ajustements.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-metteur-en-scene",
+          "role": "metteur-en-scene",
+          "after": [
+            "mandat"
+          ],
+          "instruction": "Propose une invitation alternative pour un autre nombre d’invités et explique les ajustements.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-redacteur",
+          "role": "redacteur",
+          "after": [
+            "discours"
+          ],
+          "instruction": "Propose une invitation alternative pour un autre nombre d’invités et explique les ajustements.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-lecteur",
+          "role": "lecteur",
+          "after": [
+            "lecture"
+          ],
+          "instruction": "Propose une invitation alternative pour un autre nombre d’invités et explique les ajustements.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-regisseur",
+          "role": "regisseur",
+          "after": [
+            "scene"
+          ],
+          "instruction": "Propose une invitation alternative pour un autre nombre d’invités et explique les ajustements.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-comptable",
+          "role": "comptable",
+          "after": [
+            "budget-final"
+          ],
+          "instruction": "Propose une invitation alternative pour un autre nombre d’invités et explique les ajustements.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-photographe",
+          "role": "photographe",
+          "after": [
+            "galerie"
+          ],
+          "instruction": "Propose une invitation alternative pour un autre nombre d’invités et explique les ajustements.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-kolor",
+          "role": "sorciere",
+          "after": [
+            "invitation",
+            "repartition"
+          ],
+          "instruction": "Composer une palette lisible pour les invitations et justifier les contrastes.",
+          "kind": "challenge",
+          "tool": "kolor"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "grand-menage-chez-mamie": {
+      "source_version": "0.1.0",
+      "pattern": "planification",
+      "activities": [
+        {
+          "step_id": "inventaire",
+          "tool": "kolor",
+          "instruction": "Coder les zones sur un plan fictif, sans produit ni matériel dangereux.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-explorateur",
+          "role": "explorateur",
+          "after": [
+            "inventaire"
+          ],
+          "instruction": "Réorganise le plan avec une zone de moins et explique les priorités; reste en simulation.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-scientifique",
+          "role": "scientifique",
+          "after": [
+            "tri-securitaire"
+          ],
+          "instruction": "Réorganise le plan avec une zone de moins et explique les priorités; reste en simulation.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-regisseur",
+          "role": "regisseur",
+          "after": [
+            "plan-quatre-zones",
+            "controle-final"
+          ],
+          "instruction": "Réorganise le plan avec une zone de moins et explique les priorités; reste en simulation.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-comptable",
+          "role": "comptable",
+          "after": [
+            "budget",
+            "bilan"
+          ],
+          "instruction": "Réorganise le plan avec une zone de moins et explique les priorités; reste en simulation.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-redacteur",
+          "role": "redacteur",
+          "after": [
+            "consignes"
+          ],
+          "instruction": "Réorganise le plan avec une zone de moins et explique les priorités; reste en simulation.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-messager",
+          "role": "messager",
+          "after": [
+            "transmission"
+          ],
+          "instruction": "Réorganise le plan avec une zone de moins et explique les priorités; reste en simulation.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-kolor",
+          "role": "explorateur",
+          "after": [
+            "inventaire"
+          ],
+          "instruction": "Coder les zones sur un plan fictif, sans produit ni matériel dangereux.",
+          "kind": "challenge",
+          "tool": "kolor"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "jardin-fermier": {
+      "source_version": "0.1.0",
+      "pattern": "enquete",
+      "activities": [
+        {
+          "step_id": "phase-3",
+          "tool": "konstellation",
+          "instruction": "Vérifier une observation de plante dans une référence publique approuvée.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-fermier",
+          "role": "fermier",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Compare deux plans de jardin selon le nombre de plants et la place disponible.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-jardinier",
+          "role": "jardinier",
+          "after": [
+            "phase-2"
+          ],
+          "instruction": "Compare deux plans de jardin selon le nombre de plants et la place disponible.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-scientifique",
+          "role": "scientifique",
+          "after": [
+            "phase-3"
+          ],
+          "instruction": "Compare deux plans de jardin selon le nombre de plants et la place disponible.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-konstellation",
+          "role": "scientifique",
+          "after": [
+            "phase-3"
+          ],
+          "instruction": "Vérifier une observation de plante dans une référence publique approuvée.",
+          "kind": "challenge",
+          "tool": "konstellation"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "laboratoire": {
+      "source_version": "0.1.0",
+      "pattern": "enquete",
+      "activities": [
+        {
+          "step_id": "phase-1",
+          "tool": "konstellation",
+          "instruction": "Comparer une observation à une référence publique approuvée et identifier une incertitude.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-scientifique",
+          "role": "scientifique",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Prédis un résultat différent si une seule variable change; propose une vérification sans expérience dangereuse.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-inventeur",
+          "role": "inventeur",
+          "after": [
+            "phase-2"
+          ],
+          "instruction": "Prédis un résultat différent si une seule variable change; propose une vérification sans expérience dangereuse.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-photographe",
+          "role": "photographe",
+          "after": [
+            "phase-3"
+          ],
+          "instruction": "Prédis un résultat différent si une seule variable change; propose une vérification sans expérience dangereuse.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-konstellation",
+          "role": "scientifique",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Comparer une observation à une référence publique approuvée et identifier une incertitude.",
+          "kind": "challenge",
+          "tool": "konstellation"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "mystere-de-la-bibliotheque": {
+      "source_version": "0.1.0",
+      "pattern": "enquete",
+      "activities": [
+        {
+          "step_id": "mots-cles",
+          "tool": "karacter",
+          "instruction": "Inventer un personnage de récit sans utiliser de données d’une personne réelle.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-lecteur",
+          "role": "lecteur",
+          "after": [
+            "observer-couvertures"
+          ],
+          "instruction": "Crée une nouvelle énigme à trois indices, puis vérifie qu’elle n’a qu’une solution.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-ecrivain",
+          "role": "ecrivain",
+          "after": [
+            "mots-cles"
+          ],
+          "instruction": "Crée une nouvelle énigme à trois indices, puis vérifie qu’elle n’a qu’une solution.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-explorateur",
+          "role": "explorateur",
+          "after": [
+            "inventaire-livres"
+          ],
+          "instruction": "Crée une nouvelle énigme à trois indices, puis vérifie qu’elle n’a qu’une solution.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-redacteur",
+          "role": "redacteur",
+          "after": [
+            "index",
+            "guide-final"
+          ],
+          "instruction": "Crée une nouvelle énigme à trois indices, puis vérifie qu’elle n’a qu’une solution.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-messager",
+          "role": "messager",
+          "after": [
+            "pret-fictif"
+          ],
+          "instruction": "Crée une nouvelle énigme à trois indices, puis vérifie qu’elle n’a qu’une solution.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-photographe",
+          "role": "photographe",
+          "after": [
+            "catalogue-images"
+          ],
+          "instruction": "Crée une nouvelle énigme à trois indices, puis vérifie qu’elle n’a qu’une solution.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-regisseur",
+          "role": "regisseur",
+          "after": [
+            "verifier-rayons"
+          ],
+          "instruction": "Crée une nouvelle énigme à trois indices, puis vérifie qu’elle n’a qu’une solution.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-karacter",
+          "role": "ecrivain",
+          "after": [
+            "mots-cles"
+          ],
+          "instruction": "Inventer un personnage de récit sans utiliser de données d’une personne réelle.",
+          "kind": "challenge",
+          "tool": "karacter"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "pique-nique-des-saisons": {
+      "source_version": "0.1.0",
+      "pattern": "planification",
+      "activities": [
+        {
+          "step_id": "observer-saison",
+          "tool": "kolor",
+          "instruction": "Faire une légende saisonnière accessible pour le menu.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-scientifique",
+          "role": "scientifique",
+          "after": [
+            "observer-saison"
+          ],
+          "instruction": "Adapte le plan fictif à deux convives de plus et à un changement de météo.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-explorateur",
+          "role": "explorateur",
+          "after": [
+            "choisir-lieu"
+          ],
+          "instruction": "Adapte le plan fictif à deux convives de plus et à un changement de météo.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-cuisinier",
+          "role": "cuisinier",
+          "after": [
+            "liste-menu"
+          ],
+          "instruction": "Adapte le plan fictif à deux convives de plus et à un changement de météo.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-comptable",
+          "role": "comptable",
+          "after": [
+            "quantites"
+          ],
+          "instruction": "Adapte le plan fictif à deux convives de plus et à un changement de météo.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-messager",
+          "role": "messager",
+          "after": [
+            "confirmation"
+          ],
+          "instruction": "Adapte le plan fictif à deux convives de plus et à un changement de météo.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-regisseur",
+          "role": "regisseur",
+          "after": [
+            "plan-repli"
+          ],
+          "instruction": "Adapte le plan fictif à deux convives de plus et à un changement de météo.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-redacteur",
+          "role": "redacteur",
+          "after": [
+            "invitation"
+          ],
+          "instruction": "Adapte le plan fictif à deux convives de plus et à un changement de météo.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-jardinier",
+          "role": "jardinier",
+          "after": [
+            "station-plantes"
+          ],
+          "instruction": "Adapte le plan fictif à deux convives de plus et à un changement de météo.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-kolor",
+          "role": "scientifique",
+          "after": [
+            "observer-saison"
+          ],
+          "instruction": "Faire une légende saisonnière accessible pour le menu.",
+          "kind": "challenge",
+          "tool": "kolor"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "rallye-des-metiers": {
+      "source_version": "0.1.0",
+      "pattern": "stations",
+      "activities": [
+        {
+          "step_id": "station-coiffure",
+          "tool": "karacter",
+          "instruction": "Créer un personnage fictif pour accueillir à la station.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-explorateur",
+          "role": "explorateur",
+          "after": [
+            "carte-village"
+          ],
+          "instruction": "Inventer une station de métier avec une consigne, deux indices et une vérification.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-coiffeuse",
+          "role": "coiffeuse",
+          "after": [
+            "station-coiffure"
+          ],
+          "instruction": "Inventer une station de métier avec une consigne, deux indices et une vérification.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-boulanger",
+          "role": "boulanger",
+          "after": [
+            "station-boulangerie"
+          ],
+          "instruction": "Inventer une station de métier avec une consigne, deux indices et une vérification.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-mecanicien",
+          "role": "mecanicien",
+          "after": [
+            "station-atelier"
+          ],
+          "instruction": "Inventer une station de métier avec une consigne, deux indices et une vérification.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-scientifique",
+          "role": "scientifique",
+          "after": [
+            "station-labo"
+          ],
+          "instruction": "Inventer une station de métier avec une consigne, deux indices et une vérification.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-messager",
+          "role": "messager",
+          "after": [
+            "message-equipe"
+          ],
+          "instruction": "Inventer une station de métier avec une consigne, deux indices et une vérification.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-comptable",
+          "role": "comptable",
+          "after": [
+            "enigme-finale"
+          ],
+          "instruction": "Inventer une station de métier avec une consigne, deux indices et une vérification.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-redacteur",
+          "role": "redacteur",
+          "after": [
+            "carnet-quete"
+          ],
+          "instruction": "Inventer une station de métier avec une consigne, deux indices et une vérification.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-karacter",
+          "role": "coiffeuse",
+          "after": [
+            "station-coiffure"
+          ],
+          "instruction": "Créer un personnage fictif pour accueillir à la station.",
+          "kind": "challenge",
+          "tool": "karacter"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "randonnee-a-velo": {
+      "source_version": "0.1.0",
+      "pattern": "planification",
+      "activities": [
+        {
+          "step_id": "lire-pneu",
+          "tool": "kolor",
+          "instruction": "Concevoir une carte fictive avec une légende lisible.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-mecanicien",
+          "role": "mecanicien",
+          "after": [
+            "lire-pneu",
+            "abc-dv"
+          ],
+          "instruction": "Compare deux itinéraires sur papier avec des critères explicites; aucun déplacement réel requis.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-scientifique",
+          "role": "scientifique",
+          "after": [
+            "air-et-valve"
+          ],
+          "instruction": "Compare deux itinéraires sur papier avec des critères explicites; aucun déplacement réel requis.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-explorateur",
+          "role": "explorateur",
+          "after": [
+            "itineraire"
+          ],
+          "instruction": "Compare deux itinéraires sur papier avec des critères explicites; aucun déplacement réel requis.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-messager",
+          "role": "messager",
+          "after": [
+            "message-depart"
+          ],
+          "instruction": "Compare deux itinéraires sur papier avec des critères explicites; aucun déplacement réel requis.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-jardinier",
+          "role": "jardinier",
+          "after": [
+            "station-nature"
+          ],
+          "instruction": "Compare deux itinéraires sur papier avec des critères explicites; aucun déplacement réel requis.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-comptable",
+          "role": "comptable",
+          "after": [
+            "glacerie"
+          ],
+          "instruction": "Compare deux itinéraires sur papier avec des critères explicites; aucun déplacement réel requis.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-lecteur",
+          "role": "lecteur",
+          "after": [
+            "rencontre"
+          ],
+          "instruction": "Compare deux itinéraires sur papier avec des critères explicites; aucun déplacement réel requis.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-redacteur",
+          "role": "redacteur",
+          "after": [
+            "journal-retour"
+          ],
+          "instruction": "Compare deux itinéraires sur papier avec des critères explicites; aucun déplacement réel requis.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-photographe",
+          "role": "photographe",
+          "after": [
+            "reportage"
+          ],
+          "instruction": "Compare deux itinéraires sur papier avec des critères explicites; aucun déplacement réel requis.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-kolor",
+          "role": "mecanicien",
+          "after": [
+            "lire-pneu",
+            "abc-dv"
+          ],
+          "instruction": "Concevoir une carte fictive avec une légende lisible.",
+          "kind": "challenge",
+          "tool": "kolor"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "salon-coiffure": {
+      "source_version": "0.1.0",
+      "pattern": "chaine-production",
+      "activities": [
+        {
+          "step_id": "phase-1",
+          "tool": "karacter",
+          "instruction": "Créer un personnage fictif et proposer un style en justifiant ses choix.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-coiffeuse",
+          "role": "coiffeuse",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Comparer deux devis fictifs et expliquer les critères de choix.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-comptable",
+          "role": "comptable",
+          "after": [
+            "phase-2"
+          ],
+          "instruction": "Comparer deux devis fictifs et expliquer les critères de choix.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-photographe",
+          "role": "photographe",
+          "after": [
+            "phase-3"
+          ],
+          "instruction": "Comparer deux devis fictifs et expliquer les critères de choix.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-karacter",
+          "role": "coiffeuse",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Créer un personnage fictif et proposer un style en justifiant ses choix.",
+          "kind": "challenge",
+          "tool": "karacter"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "sorciere-solo": {
+      "source_version": "1.0.0",
+      "pattern": "pratique-individuelle",
+      "activities": [
+        {
+          "step_id": "mesurer",
+          "tool": "kolor",
+          "instruction": "Créer une carte de mesure avec un code visuel.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-sorciere",
+          "role": "sorciere",
+          "after": [
+            "mesurer",
+            "expliquer"
+          ],
+          "instruction": "Trouve une autre façon de représenter ta mesure et explique son équivalence.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-kolor",
+          "role": "sorciere",
+          "after": [
+            "mesurer",
+            "expliquer"
+          ],
+          "instruction": "Créer une carte de mesure avec un code visuel.",
+          "kind": "challenge",
+          "tool": "kolor"
+        }
+      ],
+      "help": {
+        "enabled": false,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "spectacle-clown": {
+      "source_version": "0.1.0",
+      "pattern": "production-collective",
+      "activities": [
+        {
+          "step_id": "phase-3",
+          "tool": "khorus",
+          "instruction": "Répéter un motif vocal original ou autorisé; noter une observation sans enregistrer ni transmettre la voix.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-clown",
+          "role": "clown",
+          "after": [
+            "phase-1"
+          ],
+          "instruction": "Propose une transition de scène alternative et explique sa fonction.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-metteur-en-scene",
+          "role": "metteur-en-scene",
+          "after": [
+            "phase-2"
+          ],
+          "instruction": "Propose une transition de scène alternative et explique sa fonction.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-musicien",
+          "role": "musicien",
+          "after": [
+            "phase-3"
+          ],
+          "instruction": "Propose une transition de scène alternative et explique sa fonction.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-khorus",
+          "role": "musicien",
+          "after": [
+            "phase-3"
+          ],
+          "instruction": "Répéter un motif vocal original ou autorisé; noter une observation sans enregistrer ni transmettre la voix.",
+          "kind": "challenge",
+          "tool": "khorus"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    },
+    "spectacle-des-histoires": {
+      "source_version": "0.1.0",
+      "pattern": "production-collective",
+      "activities": [
+        {
+          "step_id": "station-personnage",
+          "tool": "karacter",
+          "instruction": "Au poste personnage, créer un personnage fictif, son intention et un choix narratif.",
+          "fallback": "Réaliser la même intention sur papier ou oralement; l’outil n’est pas exigé."
+        },
+        {
+          "step_id": "bande-son",
+          "tool": "khorus",
+          "instruction": "Essayer un motif vocal original ou autorisé et verbaliser une amélioration; aucune voix enregistrée ne sort du poste.",
+          "fallback": "Décrire le rythme ou le réaliser oralement."
+        }
+      ],
+      "offers": [
+        {
+          "id": "defi-ecrivain",
+          "role": "ecrivain",
+          "after": [
+            "idees",
+            "petit-livre"
+          ],
+          "instruction": "Écris une fin alternative et justifie le changement de point de vue.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-redacteur",
+          "role": "redacteur",
+          "after": [
+            "mots-cles"
+          ],
+          "instruction": "Écris une fin alternative et justifie le changement de point de vue.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-politicien",
+          "role": "politicien",
+          "after": [
+            "vote-theme"
+          ],
+          "instruction": "Écris une fin alternative et justifie le changement de point de vue.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-metteur-en-scene",
+          "role": "metteur-en-scene",
+          "after": [
+            "distribution"
+          ],
+          "instruction": "Écris une fin alternative et justifie le changement de point de vue.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-lecteur",
+          "role": "lecteur",
+          "after": [
+            "lecture-voix"
+          ],
+          "instruction": "Écris une fin alternative et justifie le changement de point de vue.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-regisseur",
+          "role": "regisseur",
+          "after": [
+            "scene"
+          ],
+          "instruction": "Écris une fin alternative et justifie le changement de point de vue.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-coiffeuse",
+          "role": "coiffeuse",
+          "after": [
+            "station-personnage"
+          ],
+          "instruction": "Écris une fin alternative et justifie le changement de point de vue.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-messager",
+          "role": "messager",
+          "after": [
+            "representer"
+          ],
+          "instruction": "Écris une fin alternative et justifie le changement de point de vue.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "defi-musicien",
+          "role": "musicien",
+          "after": [
+            "bande-son"
+          ],
+          "instruction": "Écris une fin alternative et justifie le changement de point de vue.",
+          "kind": "challenge",
+          "tool": null
+        },
+        {
+          "id": "atelier-karacter",
+          "role": "coiffeuse",
+          "after": [
+            "station-personnage"
+          ],
+          "instruction": "Au poste personnage, créer un personnage fictif, son intention et un choix narratif.",
+          "kind": "challenge",
+          "tool": "karacter"
+        }
+      ],
+      "help": {
+        "enabled": true,
+        "max_active_per_learner": 1,
+        "rule": "Expliquer une méthode sans effectuer le travail à la place du responsable."
+      }
+    }
+  }
+}
